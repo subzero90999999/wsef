@@ -1,0 +1,56 @@
+ body{
+      font-family: Arial;
+      background:#f5f5f5;
+      margin:0;
+      padding:20px;
+      background-image: url(https://electrek.co/wp-content/uploads/sites/3/2026/03/Xiaomi-Vision-Gran-Turismo-hero.jpg?quality=82&strip=all);
+    }
+
+    .products{
+      display:grid;
+      grid-template-columns:repeat(auto-fill,minmax(220px,1fr));
+      gap:20px;
+    }
+
+    .card{
+      background:rgba(255, 255, 255, 0.322);
+      border-radius:10px;
+      padding:15px;
+      box-shadow:0 4px 10px rgba(0,0,0,0.1);
+      text-align:center;
+    }
+    .card:hover{
+      box-shadow:0 6px 15px rgba(0,0,0,0.2);
+      background:white;
+     transform:translateY(-5px);
+    }
+
+    .card img{
+      width:100%;
+      height:160px;
+      object-fit:cover;
+      border-radius:8px;
+    }
+
+    .price{
+      font-weight:bold;
+      color:green;
+    }
+
+    .rating{
+      color:orange;
+    }
+
+    button{
+      margin-top:10px;
+      padding:8px 12px;
+      border:none;
+      background:#b10303;
+      color:white;
+      border-radius:11px;
+      cursor:pointer;
+    }
+
+    button:hover{
+      background:#00b30c;
+    }
